@@ -1,0 +1,62 @@
+# .NET
+bin/
+obj/
+*.user
+*.suo
+*.userosscache
+*.sln.docstates
+*.userprefs
+*.pidb
+*.svclog
+*.tlb
+*.tlh
+*.bak
+*.cache
+*.ilk
+*.log
+*.lib
+*.sbr
+*.orig
+*.[Rr]e[Ss]harper
+*.[Rr]e[Ss]harper.user
+*.DotSettings
+*.DotSettings.user
+*.resharper
+*.idea
+*.vs/
+*.ncrunchsolution
+*.ncrunchproject
+*.ncrunchsegment
+*.ncrunchsolution
+*.ncrunchproject
+*.ncrunchsegment
+
+# Node
+node_modules/
+frontend/venetory-frontend/node_modules/
+frontend/venetory-frontend/build/
+frontend/venetory-frontend/.env
+frontend/venetory-frontend/.env.local
+frontend/venetory-frontend/.env.production
+
+# Database
+*.mdf
+*.ldf
+*.ndf
+
+# OS
+.DS_Store
+Thumbs.db
+desktop.ini
+
+# IDE
+.vscode/
+.idea/
+*.swp
+*.swo
+*~
+
+# User-specific files
+*.user
+*.userosscache
+*.sln.docstates
